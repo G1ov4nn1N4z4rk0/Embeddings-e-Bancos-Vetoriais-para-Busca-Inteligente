@@ -3,7 +3,7 @@ Projeto utilizando embeddings e banco vetorial para busca semântica.
 
 ## Tecnologias
 - Python
-- Hugging Face
+- HuggingFace
 - Similaridade do Cosseno
 
 ## Autor
